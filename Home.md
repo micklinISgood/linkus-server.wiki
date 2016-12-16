@@ -12,6 +12,5 @@ create table linkusUser (
     lat decimal(10,5),
     lng decimal(10,5),
     PRIMARY KEY (fbid),
-    UNIQUE (lat,lng)
 );
 ```
